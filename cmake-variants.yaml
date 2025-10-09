@@ -25,7 +25,7 @@ board:
       settings:
         MBED_TARGET: NUCLEO_L432KC
         # We're not flashing for now
-        UPLOAD_METHOD: NONE
+        UPLOAD_METHOD: MBED
 
     # Example placeholder for other targets (uncomment/duplicate as needed)
     # YOUR_MBED_TARGET:

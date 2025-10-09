@@ -274,6 +274,20 @@ FETCHCONTENT_QUIET:BOOL=ON
 //Enables UPDATE_DISCONNECTED behavior for all content population
 FETCHCONTENT_UPDATES_DISCONNECTED:BOOL=OFF
 
+//Path to the JLink flash executable
+JLINK:FILEPATH=JLINK-NOTFOUND
+
+//Path to the JLink GDB server
+JLINK_GDBSERVER:FILEPATH=JLINK_GDBSERVER-NOTFOUND
+
+//Use a J-Link connected over the network with the given <ip addr>[:port]
+JLINK_NETWORK_ADDRESS:STRING=
+
+//If true, suppress GUI dialog boxes from the J-Link software.
+//  Note: does not suppress license dialogs from J-Link EDU and
+// On-Board probes, these are intentionally impossible to disable.
+JLINK_NO_GUI:BOOL=OFF
+
 //If true, Mbed OS will create its own virtual environment (venv)
 // and install its Python packages there.  This removes the need
 // to manually install Python packages.
@@ -316,7 +330,7 @@ MBED_UPLOAD_BASE_ADDR:STRING=0x8000000
 MBED_UPLOAD_SERIAL_NUMBER:STRING=
 
 //No help, variable specified on the command line.
-UPLOAD_METHOD:STRING=NONE
+UPLOAD_METHOD:STRING=MBED
 
 //Path to ambiq_svl Python script. This script is part of the mbed-ce-tools
 // python package.
@@ -537,6 +551,8 @@ CMAKE_UNAME:INTERNAL=/usr/bin/uname
 CMAKE_VERBOSE_MAKEFILE-ADVANCED:INTERNAL=1
 //Details about finding Python3
 FIND_PACKAGE_MESSAGE_DETAILS_Python3:INTERNAL=[/Users/michitanaka/FS-onboarding/mbed-os/venv/bin/python3.13][found components: Interpreter ][v3.13.7()]
+JLINK_EXE_SELECT_ARG:INTERNAL=
+JLINK_NOGUI_ARG:INTERNAL=
 MBED_DISABLE_MCU_TARGET_FILE_FILES:INTERNAL=
 MBED_DISABLE_MCU_TARGET_FILE_TARGETS:INTERNAL=
 //Previous mbed target this dir was configured with
@@ -557,6 +573,8 @@ _Python3_EXECUTABLE:INTERNAL=/Users/michitanaka/FS-onboarding/mbed-os/venv/bin/p
 //Python3 Properties
 _Python3_INTERPRETER_PROPERTIES:INTERNAL=Python;3;13;7;64;<none>;cpython-313-darwin.so;abi3;/nix/store/i8r431v9g2hwh9g0kkp2lrgd426szgnq-python3-3.13.7/lib/python3.13;/Users/michitanaka/FS-onboarding/mbed-os/venv/lib/python3.13;/Users/michitanaka/FS-onboarding/mbed-os/venv/lib/python3.13/site-packages;/Users/michitanaka/FS-onboarding/mbed-os/venv/lib/python3.13/site-packages
 _Python3_INTERPRETER_SIGNATURE:INTERNAL=67ac34a8e454b7fae30dd1b98123d21f
+//Interpreter reason failure
+_Python3_Interpreter_REASON_FAILURE:INTERNAL=
 //NumPy reason failure
 _Python3_NumPy_REASON_FAILURE:INTERNAL=
 

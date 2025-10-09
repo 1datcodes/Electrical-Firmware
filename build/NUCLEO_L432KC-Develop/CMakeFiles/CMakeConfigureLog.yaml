@@ -2770,3 +2770,129 @@ events:
       
       
 ...
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "mbed-os/tools/cmake/upload_methods/FindJLINK.cmake:38 (find_program)"
+      - "mbed-os/tools/cmake/upload_methods/UploadMethodJLINK.cmake:17 (find_package)"
+      - "mbed-os/tools/cmake/UploadMethodManager.cmake:115 (include)"
+      - "mbed-os/CMakeLists.txt:237 (include)"
+    mode: "program"
+    variable: "JLINK"
+    description: "Path to the JLink flash executable"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "JLinkExe"
+    candidate_directories:
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/Users/michitanaka/.nix-profile/bin/"
+      - "/etc/profiles/per-user/michitanaka/bin/"
+      - "/run/current-system/sw/bin/"
+      - "/nix/var/nix/profiles/default/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+    searched_directories:
+      - "/opt/homebrew/bin/JLinkExe"
+      - "/opt/homebrew/sbin/JLinkExe"
+      - "/Users/michitanaka/.nix-profile/bin/JLinkExe"
+      - "/etc/profiles/per-user/michitanaka/bin/JLinkExe"
+      - "/run/current-system/sw/bin/JLinkExe"
+      - "/nix/var/nix/profiles/default/bin/JLinkExe"
+      - "/usr/local/bin/JLinkExe"
+      - "/usr/bin/JLinkExe"
+      - "/bin/JLinkExe"
+      - "/usr/sbin/JLinkExe"
+      - "/sbin/JLinkExe"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/michitanaka/.nix-profile/bin"
+        - "/etc/profiles/per-user/michitanaka/bin"
+        - "/run/current-system/sw/bin"
+        - "/nix/var/nix/profiles/default/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "mbed-os/tools/cmake/upload_methods/FindJLINK.cmake:39 (find_program)"
+      - "mbed-os/tools/cmake/upload_methods/UploadMethodJLINK.cmake:17 (find_package)"
+      - "mbed-os/tools/cmake/UploadMethodManager.cmake:115 (include)"
+      - "mbed-os/CMakeLists.txt:237 (include)"
+    mode: "program"
+    variable: "JLINK_GDBSERVER"
+    description: "Path to the JLink GDB server"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "JLinkGDBServer"
+    candidate_directories:
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/Users/michitanaka/.nix-profile/bin/"
+      - "/etc/profiles/per-user/michitanaka/bin/"
+      - "/run/current-system/sw/bin/"
+      - "/nix/var/nix/profiles/default/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+    searched_directories:
+      - "/opt/homebrew/bin/JLinkGDBServer"
+      - "/opt/homebrew/sbin/JLinkGDBServer"
+      - "/Users/michitanaka/.nix-profile/bin/JLinkGDBServer"
+      - "/etc/profiles/per-user/michitanaka/bin/JLinkGDBServer"
+      - "/run/current-system/sw/bin/JLinkGDBServer"
+      - "/nix/var/nix/profiles/default/bin/JLinkGDBServer"
+      - "/usr/local/bin/JLinkGDBServer"
+      - "/usr/bin/JLinkGDBServer"
+      - "/bin/JLinkGDBServer"
+      - "/usr/sbin/JLinkGDBServer"
+      - "/sbin/JLinkGDBServer"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/michitanaka/.nix-profile/bin"
+        - "/etc/profiles/per-user/michitanaka/bin"
+        - "/run/current-system/sw/bin"
+        - "/nix/var/nix/profiles/default/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/bin"
+...

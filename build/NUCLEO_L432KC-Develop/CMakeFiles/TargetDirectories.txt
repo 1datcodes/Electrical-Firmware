@@ -1,4 +1,5 @@
 /Users/michitanaka/FS-onboarding/build/NUCLEO_L432KC-Develop/CMakeFiles/mbed_app.dir
+/Users/michitanaka/FS-onboarding/build/NUCLEO_L432KC-Develop/CMakeFiles/flash-mbed_app.dir
 /Users/michitanaka/FS-onboarding/build/NUCLEO_L432KC-Develop/CMakeFiles/edit_cache.dir
 /Users/michitanaka/FS-onboarding/build/NUCLEO_L432KC-Develop/CMakeFiles/rebuild_cache.dir
 /Users/michitanaka/FS-onboarding/build/NUCLEO_L432KC-Develop/mbed-os/CMakeFiles/mbed-os.dir
